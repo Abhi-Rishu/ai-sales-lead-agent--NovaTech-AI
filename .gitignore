@@ -1,0 +1,35 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+faiss_index/
+
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Application logs
+logs/
+*.log
+
+# Testing cache
+.pytest_cache/
+.coverage
+
+# IDE settings
+.vscode/
+
+# Temporary frontend test
+test_streamlit.py
+
+# Streamlit secrets
+.streamlit/secrets.toml

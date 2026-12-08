@@ -1,0 +1,25 @@
+﻿Product: Nova CRM Software
+
+Description:
+Customer relationship management software designed for sales teams and business development teams.
+
+Features:
+- Customer and contact management
+- Sales pipeline tracking
+- Automated sales reporting
+- Lead scoring and qualification
+- Follow-up reminders
+- Email integration
+- Sales performance dashboard
+
+Pricing:
+Basic Plan: INR 999 per user per month
+Professional Plan: INR 1,999 per user per month
+Enterprise Plan: Custom pricing
+
+Implementation:
+Standard setup takes 3 to 7 business days.
+
+Support:
+Online training and technical support are available.
+A free product demonstration can be requested.

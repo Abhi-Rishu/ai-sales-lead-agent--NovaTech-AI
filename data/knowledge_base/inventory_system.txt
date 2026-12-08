@@ -1,0 +1,26 @@
+﻿Product: Nova Inventory Management System
+
+Description:
+Cloud-based inventory management software for small and medium-sized businesses.
+
+Features:
+- Real-time stock tracking
+- Purchase order management
+- Barcode scanning
+- Low-stock alerts
+- Multi-warehouse management
+- Inventory analytics and reporting
+- Supplier management
+
+Pricing:
+Basic Plan: INR 25,000 per year
+Professional Plan: INR 60,000 per year
+Enterprise Plan: Starting from INR 150,000 per year
+
+Implementation:
+Standard implementation takes 7 to 15 business days.
+Customized implementations may require additional time.
+
+Support:
+Email and telephone support are available.
+Product demonstrations are available upon request.

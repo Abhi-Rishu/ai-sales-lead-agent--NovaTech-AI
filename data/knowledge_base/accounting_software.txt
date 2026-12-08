@@ -1,0 +1,24 @@
+﻿Product: Nova Accounting Software
+
+Description:
+Business accounting and financial management software for small and medium-sized enterprises.
+
+Features:
+- Accounts payable and receivable
+- GST invoicing
+- General ledger management
+- Bank reconciliation
+- Financial reporting
+- Profit and loss statements
+- Expense management
+
+Pricing:
+Basic Plan: INR 15,000 per year
+Professional Plan: INR 35,000 per year
+Enterprise Plan: Custom pricing
+
+Implementation:
+Standard implementation takes 5 to 10 business days.
+
+Support:
+Initial onboarding and online training are available.
