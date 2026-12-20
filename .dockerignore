@@ -12,3 +12,4 @@ logs/
 .pytest_cache/
 .streamlit/secrets.toml
 test_streamlit.py
+.env.*

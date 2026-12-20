@@ -33,3 +33,5 @@ test_streamlit.py
 
 # Streamlit secrets
 .streamlit/secrets.toml
+
+.env.cloud
