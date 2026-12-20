@@ -1,0 +1,14 @@
+
+.venv/
+venv/
+.git/
+.env
+.env.*
+.vscode/
+logs/
+*.log
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+test_streamlit.py

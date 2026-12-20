@@ -1,5 +1,6 @@
 
 from fastapi import APIRouter
+from app.rate_limiter import check_ai_rate_limit
 
 from app.api_schemas import (
     KnowledgeSearchRequest,
@@ -24,6 +25,8 @@ router = APIRouter(
 def search_knowledge(
     request: KnowledgeSearchRequest
 ):
+
+    check_ai_rate_limit()
 
     return similarity_search(
         query=request.query,

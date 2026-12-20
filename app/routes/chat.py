@@ -1,5 +1,6 @@
 
 from fastapi import APIRouter
+from app.rate_limiter import check_ai_rate_limit
 
 from langchain_core.messages import (
     HumanMessage,
@@ -30,6 +31,7 @@ def chat_with_assistant(
     request: ChatRequest
 ):
 
+    check_ai_rate_limit()
     result = sales_assistant.invoke(
         {
             "messages": [

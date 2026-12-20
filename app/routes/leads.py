@@ -1,5 +1,6 @@
 
 from fastapi import APIRouter, HTTPException
+from app.rate_limiter import check_ai_rate_limit
 
 from app.api_schemas import (
     LeadCreateRequest,
@@ -34,6 +35,8 @@ router = APIRouter(
     status_code=201
 )
 def create_lead(request: LeadCreateRequest):
+
+    check_ai_rate_limit()
 
     result = sales_agent.invoke(
         {

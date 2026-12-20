@@ -1,15 +1,32 @@
 
+import os
 import requests
 
+from dotenv import load_dotenv
 
-BASE_URL = "http://127.0.0.1:8000"
+load_dotenv()
+
+BASE_URL = os.getenv(
+    "API_BASE_URL",
+    "http://127.0.0.1:8000"
+)
+
+API_KEY = os.getenv("NOVATECH_API_KEY")
 
 
 def api_request(method, endpoint, **kwargs):
 
+    headers = dict(
+        kwargs.pop("headers", {}) or {}
+    )
+
+    if API_KEY:
+        headers["X-API-Key"] = API_KEY
+
     response = requests.request(
         method=method,
         url=f"{BASE_URL}{endpoint}",
+        headers=headers,
         timeout=120,
         **kwargs
     )

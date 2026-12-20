@@ -14,6 +14,9 @@ from app.database import engine
 
 from app.config import GEMINI_MODEL
 
+from fastapi import Depends
+from app.security import require_api_key
+
 from app.routes import (
     leads,
     chat,
@@ -35,13 +38,29 @@ app = FastAPI(
 
 # Register API routers
 
-app.include_router(leads.router)
+protected_dependencies = [
+    Depends(require_api_key)
+]
 
-app.include_router(chat.router)
+app.include_router(
+    leads.router,
+    dependencies=protected_dependencies
+)
 
-app.include_router(analytics.router)
+app.include_router(
+    chat.router,
+    dependencies=protected_dependencies
+)
 
-app.include_router(knowledge.router)
+app.include_router(
+    analytics.router,
+    dependencies=protected_dependencies
+)
+
+app.include_router(
+    knowledge.router,
+    dependencies=protected_dependencies
+)
 
 
 # Application information
@@ -121,3 +140,4 @@ async def log_requests(request: Request, call_next):
     )
 
     return response
+

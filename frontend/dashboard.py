@@ -4,6 +4,8 @@ import requests
 import csv
 import io
 import html
+import os
+import secrets
 
 from api_client import (
     check_health,
@@ -26,6 +28,79 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
+# AUTHENTICATION
+
+def require_login():
+
+    expected_password = os.getenv(
+        "NOVATECH_DEMO_PASSWORD"
+    )
+
+    if not expected_password:
+        st.error(
+            "Demo access is not configured."
+        )
+        st.stop()
+
+    if st.session_state.get(
+        "demo_authenticated", False
+    ):
+        return
+
+    st.title("🤖 NovaTech AI")
+
+    st.subheader("Sales Management Portal")
+
+    st.info(
+        "Enter your demo access password to continue."
+    )
+
+    with st.form(
+        "login_form",
+        clear_on_submit=True
+    ):
+
+        password = st.text_input(
+            "Access Password",
+            type="password"
+        )
+
+        submitted = st.form_submit_button(
+            "Login",
+            use_container_width=True
+        )
+
+    if submitted:
+
+        if secrets.compare_digest(
+            password.encode("utf-8"),
+            expected_password.encode("utf-8")
+        ):
+
+            st.session_state[
+                "demo_authenticated"
+            ] = True
+
+            st.rerun()
+
+        else:
+
+            st.error("Invalid access password.")
+
+    st.stop()
+
+
+require_login()
+
+
+if st.sidebar.button(
+    "Logout",
+    key="demo_logout"
+):
+
+    st.session_state.clear()
+
+    st.rerun()
 
 # CUSTOM STYLING
 
