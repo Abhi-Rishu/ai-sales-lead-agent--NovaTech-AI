@@ -15,6 +15,20 @@ company knowledge, and generate grounded sales responses.
 It provides a FastAPI REST backend, PostgreSQL database,
 and an interactive Streamlit frontend.
 
+## Live Deployment
+
+- [Live Application](https://novatech-ai-frontend.onrender.com)
+- [FastAPI Documentation](https://novatech-ai-backend.onrender.com/docs)
+
+The application is containerized using Docker and deployed
+on Render Cloud with Neon PostgreSQL.
+
+Features include API key authentication, password-protected
+dashboard access, rate limiting, and 32 automated tests.
+
+Note: Free-tier cloud services may experience cold starts.
+Demo access credentials are available upon request.
+
 ## Key Features
 
 - AI-powered customer lead qualification
